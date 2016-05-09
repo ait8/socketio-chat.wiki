@@ -1,0 +1,5 @@
+# 開発手法
+サービス開発・保守の受け継ぎをスムーズにおこなうため、開発に関することをWikiに記録します。
+
+## もしもこんな時は..
+* [「Error: Failed to lookup view “chat” in views directory “/views”」というエラーが表示される]()
