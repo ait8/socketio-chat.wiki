@@ -7,3 +7,4 @@
 
 ## 解決法
 * 所有者をmongodbに変更する． `chown mongod:mongod mongod.lock`
+* ただ，この後にait-adminに戻しても動いたから正直謎．
